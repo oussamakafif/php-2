@@ -1,0 +1,121 @@
+/* Mise en forme generale de l'application (style CSS vu dans les slides du cours). */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.container {
+    width: 760px;
+    max-width: calc(100% - 32px);
+    margin: 48px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #d6dee3;
+    padding: 8px;
+}
+
+thead {
+    background: #0878a0;
+    color: white;
+}
+
+.col_number {
+    width: 12%;
+    text-align: center;
+}
+
+.col_text {
+    width: 33%;
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 12%;
+    text-align: center;
+}
+
+.row:nth-child(even) {
+    background: #f7fafa;
+}
+
+.summary {
+    margin: 10px 0;
+    text-align: right;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 3px;
+    padding: 9px 14px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-add {
+    background: #51a83b;
+}
+
+.btn-delete {
+    background: #cf3d34;
+}
+
+.btn-data,
+.btn-cancel {
+    background: #8a9a1b;
+}
+
+.form-container {
+    border: 1px solid #aaa;
+    background: white;
+    padding: 24px;
+}
+
+.form-container form {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-container form .actions {
+    grid-column: 1 / -1;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 7px;
+}
+
+pre {
+    min-height: 180px;
+    overflow: auto;
+    border: 1px solid #ddd;
+    background: #f8f8f8;
+    padding: 12px;
+}
